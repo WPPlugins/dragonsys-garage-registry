@@ -1,0 +1,1993 @@
+{
+    "@meta": {
+        "version": "3.3.9.1",
+        "build": 1787279953
+    },
+    "pods": [
+        {
+            "name": "mod_cat",
+            "id": 312,
+            "label": "Categories",
+            "description": "",
+            "type": "taxonomy",
+            "storage": "meta",
+            "label_singular": "Category",
+            "public": "1",
+            "show_ui": "1",
+            "hierarchical": "1",
+            "publicly_queryable": "0",
+            "dynamic_features_allow": "inherit",
+            "rest_enable": "1",
+            "_migrated_28": "1",
+            "built_in_post_types_modification": "1",
+            "built_in_post_types_race_result": "0",
+            "built_in_post_types_track": "0",
+            "built_in_post_types_vehicle": "0",
+            "built_in_post_types_club": "0",
+            "built_in_post_types_event_type": "0",
+            "built_in_post_types_race_series": "0",
+            "built_in_post_types_dyno_run": "0",
+            "built_in_post_types_season_standing": "0",
+            "show_in_menu": "1",
+            "menu_location": "submenu",
+            "menu_location_custom": "edit.php?post_type=vehicle",
+            "menu_position": "0",
+            "show_in_nav_menus": "1",
+            "show_tagcloud": "1",
+            "show_in_quick_edit": "1",
+            "show_admin_column": "0",
+            "show_admin_column_filter": "0",
+            "groups": [
+                {
+                    "name": "more_fields",
+                    "id": 313,
+                    "label": "More Fields",
+                    "description": "",
+                    "weight": 0,
+                    "fields": []
+                }
+            ]
+        },
+        {
+            "name": "club",
+            "id": 268,
+            "label": "Clubs",
+            "description": "A car club or racing organisation.",
+            "type": "post_type",
+            "storage": "meta",
+            "label_singular": "Club",
+            "public": "1",
+            "show_ui": "1",
+            "publicly_queryable": "1",
+            "rest_enable": "1",
+            "supports_title": "1",
+            "supports_editor": "0",
+            "supports_thumbnail": "1",
+            "menu_icon": "dashicons-groups",
+            "menu_position": "11",
+            "has_archive": "1",
+            "rewrite": "1",
+            "hierarchical": "0",
+            "dynamic_features_allow": "inherit",
+            "_migrated_28": "1",
+            "built_in_taxonomies_mod_cat": "0",
+            "pfat_enable": "1",
+            "pfat_single": "Club Single",
+            "pfat_append": "append",
+            "pfat_run_outside_loop": "0",
+            "show_in_menu": "1",
+            "menu_location_custom": "edit.php?post_type=vehicle",
+            "show_in_nav_menus": "1",
+            "show_in_admin_bar": "1",
+            "groups": [
+                {
+                    "name": "club_details",
+                    "id": 269,
+                    "label": "Club Details",
+                    "description": "",
+                    "weight": 0,
+                    "fields": [
+                        {
+                            "name": "club_website",
+                            "id": 270,
+                            "label": "Website",
+                            "description": "",
+                            "weight": 0,
+                            "type": "text"
+                        },
+                        {
+                            "name": "club_notes",
+                            "id": 271,
+                            "label": "Notes",
+                            "description": "",
+                            "weight": 1,
+                            "type": "paragraph"
+                        },
+                        {
+                            "name": "gallery",
+                            "id": 498,
+                            "label": "Photos",
+                            "description": "Tag any images that belong to this item. The same image can be added to several items.",
+                            "weight": 2,
+                            "type": "file",
+                            "file_format_type": "multi",
+                            "file_uploader": "attachment",
+                            "file_type": "images",
+                            "file_add_button": "Add Photos"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "dyno_run",
+            "id": 50,
+            "label": "Dyno Runs",
+            "description": "The result of a dyno session. It has no public page of its own and shows up on the vehicle page.",
+            "type": "post_type",
+            "storage": "meta",
+            "label_singular": "Dyno Run",
+            "public": "0",
+            "show_ui": "1",
+            "publicly_queryable": "0",
+            "rest_enable": "0",
+            "supports_title": "1",
+            "supports_editor": "0",
+            "supports_thumbnail": "1",
+            "menu_icon": "dashicons-chart-line",
+            "menu_position": "8",
+            "has_archive": "0",
+            "rewrite": "1",
+            "hierarchical": "0",
+            "dynamic_features_allow": "1",
+            "_migrated_28": "1",
+            "built_in_taxonomies_mod_cat": "0",
+            "exclude_from_search": "1",
+            "show_in_menu": "1",
+            "restrict_dynamic_features": "1",
+            "restricted_dynamic_features": [
+                "form"
+            ],
+            "restricted_dynamic_features_forms": [
+                "edit",
+                "add"
+            ],
+            "show_access_restricted_messages": "inherit",
+            "show_access_admin_notices": "inherit",
+            "menu_location_custom": "edit.php?post_type=vehicle",
+            "show_in_nav_menus": "1",
+            "show_in_admin_bar": "1",
+            "groups": [
+                {
+                    "name": "dyno_run_details",
+                    "id": 51,
+                    "label": "Dyno Run Details",
+                    "description": "",
+                    "weight": 0,
+                    "fields": [
+                        {
+                            "name": "dyno_vehicle",
+                            "id": 52,
+                            "label": "Vehicle",
+                            "description": "",
+                            "weight": 0,
+                            "type": "pick",
+                            "pick_object": "post_type",
+                            "pick_val": "vehicle",
+                            "pick_format_type": "single",
+                            "pick_format_single": "dropdown",
+                            "required": "1"
+                        },
+                        {
+                            "name": "dyno_date",
+                            "id": 53,
+                            "label": "Date",
+                            "description": "",
+                            "weight": 1,
+                            "type": "date",
+                            "date_format_type": "date",
+                            "date_format": "mdy",
+                            "date_html5": "1"
+                        },
+                        {
+                            "name": "dyno_shop",
+                            "id": 54,
+                            "label": "Shop \/ Dyno",
+                            "description": "e.g. Mustang, DynoJet",
+                            "weight": 2,
+                            "type": "text"
+                        },
+                        {
+                            "name": "dyno_hp",
+                            "id": 55,
+                            "label": "Horsepower (whp)",
+                            "description": "",
+                            "weight": 3,
+                            "type": "number",
+                            "number_format_type": "number",
+                            "number_decimals": "1"
+                        },
+                        {
+                            "name": "dyno_torque",
+                            "id": 56,
+                            "label": "Torque (wtq)",
+                            "description": "",
+                            "weight": 4,
+                            "type": "number",
+                            "number_format_type": "number",
+                            "number_decimals": "1"
+                        },
+                        {
+                            "name": "dyno_file",
+                            "id": 57,
+                            "label": "Dyno Sheet",
+                            "description": "Upload the dyno graph or sheet.",
+                            "weight": 5,
+                            "type": "file",
+                            "file_format_type": "single",
+                            "file_uploader": "attachment"
+                        },
+                        {
+                            "name": "dyno_notes",
+                            "id": 58,
+                            "label": "Notes",
+                            "description": "",
+                            "weight": 6,
+                            "type": "paragraph"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "event_type",
+            "id": 272,
+            "label": "Event Types",
+            "description": "The kind of event a timeslip was run at.",
+            "type": "post_type",
+            "storage": "meta",
+            "label_singular": "Event Type",
+            "public": "1",
+            "show_ui": "1",
+            "publicly_queryable": "1",
+            "rest_enable": "1",
+            "supports_title": "1",
+            "supports_editor": "0",
+            "supports_thumbnail": "1",
+            "menu_icon": "dashicons-flag",
+            "menu_position": "12",
+            "has_archive": "1",
+            "rewrite": "1",
+            "hierarchical": "0",
+            "dynamic_features_allow": "inherit",
+            "_migrated_28": "1",
+            "built_in_taxonomies_mod_cat": "0",
+            "pfat_enable": "1",
+            "pfat_single": "Event Type Single",
+            "pfat_append": "append",
+            "pfat_run_outside_loop": "0",
+            "rewrite_custom_slug": "event-types",
+            "show_in_menu": "1",
+            "menu_location_custom": "edit.php?post_type=vehicle",
+            "show_in_nav_menus": "1",
+            "show_in_admin_bar": "1",
+            "groups": [
+                {
+                    "name": "event_type_details",
+                    "id": 273,
+                    "label": "Event Type Details",
+                    "description": "",
+                    "weight": 0,
+                    "fields": [
+                        {
+                            "name": "event_type_notes",
+                            "id": 274,
+                            "label": "Notes",
+                            "description": "",
+                            "weight": 0,
+                            "type": "paragraph"
+                        },
+                        {
+                            "name": "gallery",
+                            "id": 499,
+                            "label": "Photos",
+                            "description": "Tag any images that belong to this item. The same image can be added to several items.",
+                            "weight": 1,
+                            "type": "file",
+                            "file_format_type": "multi",
+                            "file_uploader": "attachment",
+                            "file_type": "images",
+                            "file_add_button": "Add Photos"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "mfg",
+            "id": 1716,
+            "label": "Manufacturers",
+            "description": "",
+            "type": "taxonomy",
+            "storage": "table",
+            "label_singular": "Manufacturer",
+            "hierarchical": "0",
+            "public": "1",
+            "show_ui": "1",
+            "rewrite": "1",
+            "rewrite_with_front": "0",
+            "rewrite_slug": "manufacturer",
+            "show_admin_column": "1",
+            "built_in_post_types_modification": "1",
+            "show_in_menu": "1",
+            "groups": [
+                {
+                    "name": "more_fields",
+                    "label": "More Fields",
+                    "fields": [
+                        {
+                            "name": "mfg_url",
+                            "id": 1718,
+                            "label": "Website",
+                            "description": "The manufacturer home page. Set once here and every part from them links to it.",
+                            "weight": 0,
+                            "type": "website"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "modification",
+            "id": 28,
+            "label": "Modifications",
+            "description": "One modification made to a vehicle. It has no public page of its own and shows up on the vehicle page.",
+            "type": "post_type",
+            "storage": "meta",
+            "label_singular": "Modification",
+            "public": "0",
+            "show_ui": "1",
+            "publicly_queryable": "0",
+            "rest_enable": "0",
+            "supports_title": "1",
+            "supports_editor": "0",
+            "supports_thumbnail": "1",
+            "menu_icon": "dashicons-admin-tools",
+            "menu_position": "6",
+            "has_archive": "0",
+            "rewrite": "1",
+            "hierarchical": "0",
+            "dynamic_features_allow": "1",
+            "_migrated_28": "1",
+            "built_in_taxonomies_mod_cat": "1",
+            "exclude_from_search": "1",
+            "show_in_menu": "1",
+            "restrict_dynamic_features": "1",
+            "restricted_dynamic_features": [
+                "form"
+            ],
+            "restricted_dynamic_features_forms": [
+                "edit",
+                "add"
+            ],
+            "show_access_restricted_messages": "inherit",
+            "show_access_admin_notices": "inherit",
+            "menu_location_custom": "edit.php?post_type=vehicle",
+            "show_in_nav_menus": "1",
+            "show_in_admin_bar": "1",
+            "built_in_taxonomies_mfg": "1",
+            "groups": [
+                {
+                    "name": "modification_details",
+                    "id": 29,
+                    "label": "Modification Details",
+                    "description": "",
+                    "weight": 0,
+                    "fields": [
+                        {
+                            "name": "mod_vehicle",
+                            "id": 172,
+                            "label": "Vehicle",
+                            "description": "Which vehicle this mod belongs to.",
+                            "weight": 0,
+                            "type": "pick",
+                            "pick_object": "post_type",
+                            "pick_val": "vehicle",
+                            "pick_format_type": "multi",
+                            "pick_format_single": "dropdown",
+                            "required": "1",
+                            "pick_format_multi": "autocomplete",
+                            "pick_limit": "0"
+                        },
+                        {
+                            "name": "mod_part",
+                            "id": 173,
+                            "label": "Part",
+                            "description": "e.g. HVAC Delete Panel",
+                            "weight": 1,
+                            "type": "text"
+                        },
+                        {
+                            "name": "mod_mfg",
+                            "id": 1719,
+                            "label": "Manufacturer",
+                            "description": "Pick from the list, or add a new one.",
+                            "weight": 2,
+                            "type": "pick",
+                            "pick_object": "taxonomy",
+                            "pick_val": "mfg",
+                            "pick_format_type": "single",
+                            "pick_format_single": "dropdown",
+                            "pick_allow_add_new": "1"
+                        },
+                        {
+                            "name": "mod_part_number",
+                            "id": 175,
+                            "label": "Part Number",
+                            "description": "",
+                            "weight": 3,
+                            "type": "text"
+                        },
+                        {
+                            "name": "mod_cost",
+                            "id": 177,
+                            "label": "Cost",
+                            "description": "",
+                            "weight": 5,
+                            "type": "currency",
+                            "currency_format_sign": "usd"
+                        },
+                        {
+                            "name": "mod_notes",
+                            "id": 178,
+                            "label": "Notes",
+                            "description": "",
+                            "weight": 6,
+                            "type": "paragraph"
+                        },
+                        {
+                            "name": "mod_part_link",
+                            "id": 529,
+                            "label": "Part Link",
+                            "description": "Optional. Product page for this part.",
+                            "weight": 7,
+                            "type": "text",
+                            "text_allowed_html_tags": "strong em a ul ol li b i",
+                            "text_max_length": "255",
+                            "repeatable": "0",
+                            "repeatable_format": "default",
+                            "default_evaluate_tags": "0",
+                            "default_empty_fields": "0",
+                            "roles_allowed": "administrator",
+                            "revisions_revision_field": "0",
+                            "enable_conditional_logic": "0",
+                            "conditional_logic_save_value": "0",
+                            "rest_pick_response": "array",
+                            "rest_pick_depth": "1",
+                            "required": "0"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "race_series",
+            "id": 275,
+            "label": "Race Series",
+            "description": "A points series run across a season.",
+            "type": "post_type",
+            "storage": "meta",
+            "label_singular": "Race Series",
+            "public": "1",
+            "show_ui": "1",
+            "publicly_queryable": "1",
+            "rest_enable": "1",
+            "supports_title": "1",
+            "supports_editor": "0",
+            "supports_thumbnail": "1",
+            "menu_icon": "dashicons-awards",
+            "menu_position": "13",
+            "has_archive": "1",
+            "rewrite": "1",
+            "hierarchical": "0",
+            "dynamic_features_allow": "inherit",
+            "_migrated_28": "1",
+            "built_in_taxonomies_mod_cat": "0",
+            "pfat_enable": "1",
+            "pfat_single": "Race Series Single",
+            "pfat_append": "append",
+            "pfat_run_outside_loop": "0",
+            "rewrite_custom_slug": "race-series",
+            "show_in_menu": "1",
+            "menu_location_custom": "edit.php?post_type=vehicle",
+            "show_in_nav_menus": "1",
+            "show_in_admin_bar": "1",
+            "groups": [
+                {
+                    "name": "race_series_details",
+                    "id": 276,
+                    "label": "Race Series Details",
+                    "description": "",
+                    "weight": 0,
+                    "fields": [
+                        {
+                            "name": "series_full_name",
+                            "id": 277,
+                            "label": "Full Name",
+                            "description": "",
+                            "weight": 0,
+                            "type": "text"
+                        },
+                        {
+                            "name": "series_club",
+                            "id": 278,
+                            "label": "Club",
+                            "description": "Organising club, if any.",
+                            "weight": 1,
+                            "type": "pick",
+                            "pick_object": "post_type",
+                            "pick_val": "club",
+                            "pick_format_type": "single",
+                            "pick_format_single": "dropdown"
+                        },
+                        {
+                            "name": "series_website",
+                            "id": 279,
+                            "label": "Website",
+                            "description": "",
+                            "weight": 2,
+                            "type": "text"
+                        },
+                        {
+                            "name": "series_notes",
+                            "id": 280,
+                            "label": "Notes",
+                            "description": "",
+                            "weight": 3,
+                            "type": "paragraph"
+                        },
+                        {
+                            "name": "gallery",
+                            "id": 500,
+                            "label": "Photos",
+                            "description": "Tag any images that belong to this item. The same image can be added to several items.",
+                            "weight": 4,
+                            "type": "file",
+                            "file_format_type": "multi",
+                            "file_uploader": "attachment",
+                            "file_type": "images",
+                            "file_add_button": "Add Photos"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "season_standing",
+            "id": 61,
+            "label": "Season Standings",
+            "description": "Where a vehicle finished in a season's points. It has no public page of its own and shows up on the vehicle page.",
+            "type": "post_type",
+            "storage": "meta",
+            "label_singular": "Season Standing",
+            "public": "0",
+            "show_ui": "1",
+            "publicly_queryable": "0",
+            "rest_enable": "0",
+            "supports_title": "1",
+            "supports_editor": "0",
+            "supports_thumbnail": "1",
+            "menu_icon": "dashicons-awards",
+            "menu_position": "9",
+            "has_archive": "0",
+            "rewrite": "1",
+            "hierarchical": "0",
+            "dynamic_features_allow": "1",
+            "_migrated_28": "1",
+            "built_in_taxonomies_mod_cat": "0",
+            "exclude_from_search": "1",
+            "show_in_menu": "1",
+            "restrict_dynamic_features": "1",
+            "restricted_dynamic_features": [
+                "form"
+            ],
+            "restricted_dynamic_features_forms": [
+                "edit",
+                "add"
+            ],
+            "show_access_restricted_messages": "inherit",
+            "show_access_admin_notices": "inherit",
+            "menu_location_custom": "edit.php?post_type=vehicle",
+            "show_in_nav_menus": "1",
+            "show_in_admin_bar": "1",
+            "groups": [
+                {
+                    "name": "season_standing_details",
+                    "id": 62,
+                    "label": "Season Standing Details",
+                    "description": "",
+                    "weight": 0,
+                    "fields": [
+                        {
+                            "name": "standing_vehicle",
+                            "id": 63,
+                            "label": "Vehicle",
+                            "description": "",
+                            "weight": 0,
+                            "type": "pick",
+                            "pick_object": "post_type",
+                            "pick_val": "vehicle",
+                            "pick_format_type": "single",
+                            "pick_format_single": "dropdown",
+                            "required": "1"
+                        },
+                        {
+                            "name": "standing_series",
+                            "id": 64,
+                            "label": "Race Series",
+                            "description": "",
+                            "weight": 1,
+                            "type": "pick",
+                            "pick_object": "post_type",
+                            "pick_val": "race_series",
+                            "pick_format_type": "single",
+                            "pick_format_single": "dropdown"
+                        },
+                        {
+                            "name": "standing_class",
+                            "id": 65,
+                            "label": "Class",
+                            "description": "e.g. Outlaw",
+                            "weight": 2,
+                            "type": "text"
+                        },
+                        {
+                            "name": "standing_season",
+                            "id": 66,
+                            "label": "Season",
+                            "description": "Year",
+                            "weight": 3,
+                            "type": "number",
+                            "number_format_type": "number",
+                            "number_decimals": "0",
+                            "number_max_length": "4",
+                            "number_format": "9999.99"
+                        },
+                        {
+                            "name": "standing_points",
+                            "id": 67,
+                            "label": "Points",
+                            "description": "",
+                            "weight": 4,
+                            "type": "number",
+                            "number_format_type": "number",
+                            "number_decimals": "0"
+                        },
+                        {
+                            "name": "standing_place",
+                            "id": 68,
+                            "label": "Overall Place",
+                            "description": "",
+                            "weight": 5,
+                            "type": "number",
+                            "number_format_type": "number",
+                            "number_decimals": "0"
+                        },
+                        {
+                            "name": "standing_notes",
+                            "id": 69,
+                            "label": "Notes",
+                            "description": "",
+                            "weight": 6,
+                            "type": "paragraph"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "race_result",
+            "id": 38,
+            "label": "Timeslips",
+            "description": "One pass down the track, recorded as a single timeslip.",
+            "type": "post_type",
+            "storage": "meta",
+            "label_singular": "Timeslip",
+            "public": "1",
+            "show_ui": "1",
+            "publicly_queryable": "1",
+            "rest_enable": "1",
+            "supports_title": "1",
+            "supports_editor": "0",
+            "supports_thumbnail": "1",
+            "menu_icon": "dashicons-media-text",
+            "menu_position": "7",
+            "has_archive": "1",
+            "rewrite": "1",
+            "hierarchical": "0",
+            "dynamic_features_allow": "inherit",
+            "_migrated_28": "1",
+            "pfat_enable": "1",
+            "pfat_single": "Timeslip Single",
+            "pfat_append": "append",
+            "pfat_run_outside_loop": "0",
+            "rewrite_custom_slug": "timeslip",
+            "built_in_taxonomies_mod_cat": "0",
+            "show_in_menu": "1",
+            "menu_location_custom": "edit.php?post_type=vehicle",
+            "show_in_nav_menus": "1",
+            "show_in_admin_bar": "1",
+            "groups": [
+                {
+                    "name": "race_result_details",
+                    "id": 39,
+                    "label": "Timeslip Details",
+                    "description": "",
+                    "weight": 0,
+                    "fields": [
+                        {
+                            "name": "result_vehicle",
+                            "id": 40,
+                            "label": "Vehicle",
+                            "description": "",
+                            "weight": 0,
+                            "type": "pick",
+                            "pick_object": "post_type",
+                            "pick_val": "vehicle",
+                            "pick_format_type": "single",
+                            "pick_format_single": "dropdown",
+                            "required": "1"
+                        },
+                        {
+                            "name": "result_date",
+                            "id": 41,
+                            "label": "Date",
+                            "description": "",
+                            "weight": 1,
+                            "type": "datetime",
+                            "datetime_type": "format",
+                            "datetime_format": "mdy",
+                            "datetime_time_type": "12",
+                            "datetime_time_format": "h_mma",
+                            "datetime_time_format_24": "hh_mm",
+                            "datetime_allow_empty": "1",
+                            "datetime_html5": "0",
+                            "repeatable": "0",
+                            "repeatable_format": "default",
+                            "default_evaluate_tags": "0",
+                            "default_empty_fields": "0",
+                            "roles_allowed": "administrator",
+                            "revisions_revision_field": "0",
+                            "enable_conditional_logic": "0",
+                            "conditional_logic_save_value": "0",
+                            "rest_pick_response": "array",
+                            "rest_pick_depth": "1",
+                            "required": "0"
+                        },
+                        {
+                            "name": "result_track",
+                            "id": 42,
+                            "label": "Track",
+                            "description": "",
+                            "weight": 2,
+                            "type": "pick",
+                            "pick_object": "post_type",
+                            "pick_val": "track",
+                            "pick_format_type": "single",
+                            "pick_format_single": "dropdown"
+                        },
+                        {
+                            "name": "result_temp",
+                            "id": 319,
+                            "label": "Temp (F)",
+                            "description": "",
+                            "weight": 3,
+                            "type": "number",
+                            "number_format_type": "number",
+                            "number_decimals": "1"
+                        },
+                        {
+                            "name": "result_lane",
+                            "id": 48,
+                            "label": "Lane",
+                            "description": "",
+                            "weight": 4,
+                            "type": "text",
+                            "text_allowed_html_tags": "strong em a ul ol li b i",
+                            "text_max_length": "255",
+                            "repeatable": "0",
+                            "repeatable_format": "default",
+                            "default_evaluate_tags": "0",
+                            "default_empty_fields": "0",
+                            "roles_allowed": "administrator",
+                            "revisions_revision_field": "0",
+                            "enable_conditional_logic": "0",
+                            "conditional_logic_save_value": "0",
+                            "rest_pick_response": "array",
+                            "rest_pick_depth": "1",
+                            "required": "0"
+                        },
+                        {
+                            "name": "result_da",
+                            "id": 256,
+                            "label": "Density Altitude (ft)",
+                            "description": "",
+                            "weight": 5,
+                            "type": "number",
+                            "number_format_type": "number",
+                            "number_format": "i18n",
+                            "number_decimals": "0",
+                            "number_format_soft": "0",
+                            "number_decimal_handling": "none",
+                            "number_step": "1",
+                            "number_max_length": "12",
+                            "number_html5": "0",
+                            "repeatable": "0",
+                            "repeatable_format": "default",
+                            "default_evaluate_tags": "0",
+                            "default_empty_fields": "0",
+                            "roles_allowed": "administrator",
+                            "revisions_revision_field": "0",
+                            "enable_conditional_logic": "0",
+                            "conditional_logic_save_value": "0",
+                            "rest_pick_response": "array",
+                            "rest_pick_depth": "1",
+                            "required": "0"
+                        },
+                        {
+                            "name": "result_dialin",
+                            "id": 321,
+                            "label": "Dial In",
+                            "description": "",
+                            "weight": 6,
+                            "type": "number",
+                            "number_format_type": "number",
+                            "number_decimals": "3"
+                        },
+                        {
+                            "name": "result_rt",
+                            "id": 322,
+                            "label": "Reaction Time (RT)",
+                            "description": "",
+                            "weight": 7,
+                            "type": "number",
+                            "number_format_type": "number",
+                            "number_decimals": "4"
+                        },
+                        {
+                            "name": "result_sixty",
+                            "id": 45,
+                            "label": "Sixty Foot",
+                            "description": "",
+                            "weight": 8,
+                            "type": "number",
+                            "number_format_type": "number",
+                            "number_decimals": "3"
+                        },
+                        {
+                            "name": "result_330",
+                            "id": 323,
+                            "label": "330 Foot",
+                            "description": "",
+                            "weight": 9,
+                            "type": "number",
+                            "number_format_type": "number",
+                            "number_decimals": "3"
+                        },
+                        {
+                            "name": "result_eighth_et",
+                            "id": 324,
+                            "label": "1\/8 ET",
+                            "description": "",
+                            "weight": 10,
+                            "type": "number",
+                            "number_format_type": "number",
+                            "number_decimals": "3"
+                        },
+                        {
+                            "name": "result_eighth_mph",
+                            "id": 325,
+                            "label": "1\/8 MPH",
+                            "description": "",
+                            "weight": 11,
+                            "type": "number",
+                            "number_format_type": "number",
+                            "number_decimals": "2"
+                        },
+                        {
+                            "name": "result_thousand",
+                            "id": 326,
+                            "label": "1000 Foot",
+                            "description": "",
+                            "weight": 12,
+                            "type": "number",
+                            "number_format_type": "number",
+                            "number_decimals": "3"
+                        },
+                        {
+                            "name": "result_et",
+                            "id": 46,
+                            "label": "1\/4 ET",
+                            "description": "",
+                            "weight": 13,
+                            "type": "number",
+                            "number_format_type": "number",
+                            "number_decimals": "3"
+                        },
+                        {
+                            "name": "result_mph",
+                            "id": 47,
+                            "label": "1\/4 MPH",
+                            "description": "",
+                            "weight": 14,
+                            "type": "number",
+                            "number_format_type": "number",
+                            "number_decimals": "2"
+                        },
+                        {
+                            "name": "result_win",
+                            "id": 327,
+                            "label": "Win\/Lose",
+                            "description": "",
+                            "weight": 15,
+                            "type": "pick",
+                            "pick_object": "custom-simple",
+                            "pick_format_type": "single",
+                            "pick_format_single": "dropdown",
+                            "pick_custom": "win|Win\nlose|Lose\nbye|Bye\nna|N\/A"
+                        },
+                        {
+                            "name": "result_notes",
+                            "id": 49,
+                            "label": "Notes",
+                            "description": "",
+                            "weight": 16,
+                            "type": "paragraph"
+                        },
+                        {
+                            "name": "result_event_type",
+                            "id": 298,
+                            "label": "Event Type",
+                            "description": "",
+                            "weight": 17,
+                            "type": "pick",
+                            "pick_object": "post_type",
+                            "pick_val": "event_type",
+                            "pick_format_type": "single",
+                            "pick_format_single": "dropdown"
+                        },
+                        {
+                            "name": "result_series",
+                            "id": 299,
+                            "label": "Race Series",
+                            "description": "",
+                            "weight": 18,
+                            "type": "pick",
+                            "pick_object": "post_type",
+                            "pick_val": "race_series",
+                            "pick_format_type": "single",
+                            "pick_format_single": "dropdown"
+                        },
+                        {
+                            "name": "result_club",
+                            "id": 300,
+                            "label": "Club",
+                            "description": "",
+                            "weight": 19,
+                            "type": "pick",
+                            "pick_object": "post_type",
+                            "pick_val": "club",
+                            "pick_format_type": "single",
+                            "pick_format_single": "dropdown"
+                        },
+                        {
+                            "name": "result_event",
+                            "id": 43,
+                            "label": "Event",
+                            "description": "",
+                            "weight": 20,
+                            "type": "text"
+                        },
+                        {
+                            "name": "result_class",
+                            "id": 44,
+                            "label": "Class",
+                            "description": "",
+                            "weight": 21,
+                            "type": "text"
+                        },
+                        {
+                            "name": "result_image",
+                            "id": 862,
+                            "label": "Image",
+                            "description": "",
+                            "weight": 22,
+                            "type": "file",
+                            "file_format_type": "single",
+                            "file_uploader": "attachment",
+                            "file_type": "images",
+                            "file_attachment_tab": "upload",
+                            "file_attachment_current_post_only": "0",
+                            "file_upload_dir": "wp",
+                            "file_edit_title": "1",
+                            "file_show_edit_link": "0",
+                            "file_linked": "0",
+                            "file_limit": "0",
+                            "file_field_template": "rows",
+                            "file_add_button": "Add File",
+                            "file_modal_title": "Attach a file",
+                            "file_modal_add_button": "Add File",
+                            "file_wp_gallery_link": "file",
+                            "file_wp_gallery_columns": "3",
+                            "file_wp_gallery_size": "thumbnail",
+                            "file_auto_set_featured_image": "0",
+                            "repeatable": "0",
+                            "repeatable_format": "default",
+                            "default_evaluate_tags": "0",
+                            "default_empty_fields": "0",
+                            "roles_allowed": "administrator",
+                            "revisions_revision_field": "0",
+                            "enable_conditional_logic": "0",
+                            "conditional_logic_save_value": "0",
+                            "rest_pick_response": "array",
+                            "rest_pick_depth": "1",
+                            "required": "0"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "track",
+            "id": 260,
+            "label": "Tracks",
+            "description": "A race track or venue.",
+            "type": "post_type",
+            "storage": "meta",
+            "label_singular": "Track",
+            "public": "1",
+            "show_ui": "1",
+            "publicly_queryable": "1",
+            "rest_enable": "1",
+            "supports_title": "1",
+            "supports_editor": "0",
+            "supports_thumbnail": "1",
+            "menu_icon": "dashicons-location",
+            "menu_position": "10",
+            "has_archive": "1",
+            "rewrite": "1",
+            "hierarchical": "0",
+            "dynamic_features_allow": "inherit",
+            "_migrated_28": "1",
+            "built_in_taxonomies_mod_cat": "0",
+            "pfat_enable": "1",
+            "pfat_single": "Track Single",
+            "pfat_append": "append",
+            "pfat_run_outside_loop": "0",
+            "show_in_menu": "1",
+            "menu_location_custom": "edit.php?post_type=vehicle",
+            "show_in_nav_menus": "1",
+            "show_in_admin_bar": "1",
+            "groups": [
+                {
+                    "name": "track_details",
+                    "id": 261,
+                    "label": "Track Details",
+                    "description": "",
+                    "weight": 0,
+                    "fields": [
+                        {
+                            "name": "track_location",
+                            "id": 262,
+                            "label": "Location",
+                            "description": "Street address",
+                            "weight": 0,
+                            "type": "text"
+                        },
+                        {
+                            "name": "track_coords",
+                            "id": 336,
+                            "label": "Coordinates",
+                            "description": "lat,long",
+                            "weight": 1,
+                            "type": "text"
+                        },
+                        {
+                            "name": "track_status",
+                            "id": 263,
+                            "label": "Status",
+                            "description": "",
+                            "weight": 2,
+                            "type": "pick",
+                            "pick_object": "custom-simple",
+                            "pick_format_type": "single",
+                            "pick_format_single": "dropdown",
+                            "pick_custom": "open|Open\nclosed|Closed\nunknown|Unknown"
+                        },
+                        {
+                            "name": "track_elevation",
+                            "id": 264,
+                            "label": "Elevation (ft)",
+                            "description": "Used by the DA calculator.",
+                            "weight": 3,
+                            "type": "number",
+                            "number_format_type": "number",
+                            "number_decimals": "0",
+                            "number_format": "9999.99"
+                        },
+                        {
+                            "name": "track_length",
+                            "id": 265,
+                            "label": "Track Length",
+                            "description": "",
+                            "weight": 4,
+                            "type": "pick",
+                            "pick_object": "custom-simple",
+                            "pick_format_type": "single",
+                            "pick_format_single": "dropdown",
+                            "pick_custom": "quarter|1\/4 Mile\neighth|1\/8 Mile\nother|Other",
+                            "pick_format_multi": "list",
+                            "pick_display_format_multi": "default",
+                            "pick_display_format_separator": ", ",
+                            "pick_allow_add_new": "1",
+                            "pick_taggable": "0",
+                            "pick_show_icon": "1",
+                            "pick_show_edit_link": "1",
+                            "pick_show_view_link": "1",
+                            "pick_limit": "0",
+                            "pick_user_role": "Administrator",
+                            "pick_sync_taxonomy": "0",
+                            "pick_sync_taxonomy_hide_taxonomy_ui": "0",
+                            "pick_post_status": "publish",
+                            "pick_post_author": "0",
+                            "repeatable": "0",
+                            "repeatable_format": "default",
+                            "default_evaluate_tags": "0",
+                            "default_empty_fields": "0",
+                            "roles_allowed": "administrator",
+                            "revisions_revision_field": "0",
+                            "enable_conditional_logic": "0",
+                            "conditional_logic_save_value": "0",
+                            "rest_pick_response": "array",
+                            "rest_pick_depth": "1",
+                            "required": "0"
+                        },
+                        {
+                            "name": "track_radio",
+                            "id": 432,
+                            "label": "Radio Station",
+                            "description": "Trackside FM frequency, e.g. 102.1 FM",
+                            "weight": 5,
+                            "type": "text"
+                        },
+                        {
+                            "name": "track_website",
+                            "id": 266,
+                            "label": "Website",
+                            "description": "",
+                            "weight": 6,
+                            "type": "text"
+                        },
+                        {
+                            "name": "track_facebook",
+                            "id": 337,
+                            "label": "Facebook",
+                            "description": "",
+                            "weight": 7,
+                            "type": "text"
+                        },
+                        {
+                            "name": "track_notes",
+                            "id": 267,
+                            "label": "Notes",
+                            "description": "",
+                            "weight": 8,
+                            "type": "paragraph"
+                        },
+                        {
+                            "name": "gallery",
+                            "id": 497,
+                            "label": "Photos",
+                            "description": "Tag any images that belong to this item. The same image can be added to several items.",
+                            "weight": 9,
+                            "type": "file",
+                            "file_format_type": "multi",
+                            "file_uploader": "attachment",
+                            "file_type": "images",
+                            "file_add_button": "Add Photos"
+                        },
+                        {
+                            "name": "track_length_other",
+                            "id": 860,
+                            "label": "Track Length (Other)",
+                            "description": "Describe the layout when Track Length is Other, e.g. autocross course or half mile.",
+                            "weight": 10,
+                            "type": "text",
+                            "text_allowed_html_tags": "strong em a ul ol li b i",
+                            "text_max_length": "255",
+                            "repeatable": "0",
+                            "repeatable_format": "default",
+                            "default_evaluate_tags": "0",
+                            "default_empty_fields": "0",
+                            "roles_allowed": "administrator",
+                            "revisions_revision_field": "0",
+                            "enable_conditional_logic": "1",
+                            "conditional_logic_save_value": "0",
+                            "rest_pick_response": "array",
+                            "rest_pick_depth": "1",
+                            "required": "0",
+                            "conditional_logic": {
+                                "action": "show",
+                                "logic": "any",
+                                "rules": [
+                                    {
+                                        "field": "track_length",
+                                        "compare": "=",
+                                        "value": "other"
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "vehicle",
+            "id": 6,
+            "label": "Vehicles",
+            "description": "A vehicle in the collection, whether it's a project car, a race car or a daily driver.",
+            "type": "post_type",
+            "storage": "meta",
+            "label_singular": "Vehicle",
+            "public": "1",
+            "show_ui": "1",
+            "publicly_queryable": "1",
+            "dynamic_features_allow": "inherit",
+            "rest_enable": "1",
+            "supports_title": "1",
+            "supports_editor": "0",
+            "_migrated_28": "1",
+            "supports_thumbnail": "1",
+            "supports_comments": "1",
+            "supports_custom_fields": "1",
+            "menu_icon": "dashicons-dashboard",
+            "menu_position": "5",
+            "has_archive": "0",
+            "rewrite": "1",
+            "rewrite_with_front": "1",
+            "hierarchical": "0",
+            "pfat_enable": "1",
+            "pfat_single": "Vehicle Single",
+            "pfat_append": "append",
+            "pfat_run_outside_loop": "0",
+            "built_in_taxonomies_mod_cat": "0",
+            "supports_quick_edit": "1",
+            "show_in_menu": "1",
+            "menu_name": "The Garage",
+            "show_in_nav_menus": "1",
+            "show_in_admin_bar": "1",
+            "groups": [
+                {
+                    "name": "more_fields",
+                    "id": 7,
+                    "label": "Vehicle Identity",
+                    "description": "",
+                    "weight": 0,
+                    "fields": [
+                        {
+                            "name": "year",
+                            "id": 154,
+                            "label": "Year",
+                            "description": "Model year, e.g. 2002",
+                            "weight": 0,
+                            "type": "number",
+                            "number_format_type": "number",
+                            "number_decimals": "0",
+                            "number_format": "9999.99",
+                            "number_max_length": "4"
+                        },
+                        {
+                            "name": "make",
+                            "id": 155,
+                            "label": "Make",
+                            "description": "e.g. Pontiac, Chevrolet",
+                            "weight": 1,
+                            "type": "text"
+                        },
+                        {
+                            "name": "model",
+                            "id": 156,
+                            "label": "Model",
+                            "description": "e.g. TransAm, Silverado",
+                            "weight": 2,
+                            "type": "text"
+                        },
+                        {
+                            "name": "nickname",
+                            "id": 157,
+                            "label": "Nickname",
+                            "description": "e.g. Dark Phoenix",
+                            "weight": 3,
+                            "type": "text"
+                        },
+                        {
+                            "name": "tagline",
+                            "id": 348,
+                            "label": "Tagline",
+                            "description": "Short description, e.g. The daily",
+                            "weight": 4,
+                            "type": "text"
+                        },
+                        {
+                            "name": "ownership_status",
+                            "id": 158,
+                            "label": "Ownership Status",
+                            "description": "",
+                            "weight": 5,
+                            "type": "pick",
+                            "pick_object": "custom-simple",
+                            "pick_format_type": "single",
+                            "pick_format_single": "dropdown",
+                            "pick_custom": "owned|Currently Owned\r\nprevious|Previously Owned\r\nsold|Sold\r\nsponsor_current|Sponsor - Current\r\nsponsor|Sponsor - Previous\r\nwanted|Wanted\r\nother|Other",
+                            "pick_format_multi": "list",
+                            "pick_display_format_multi": "default",
+                            "pick_display_format_separator": ", ",
+                            "pick_allow_add_new": "1",
+                            "pick_taggable": "0",
+                            "pick_show_icon": "1",
+                            "pick_show_edit_link": "1",
+                            "pick_show_view_link": "1",
+                            "pick_limit": "0",
+                            "pick_user_role": "Administrator",
+                            "pick_sync_taxonomy": "0",
+                            "pick_sync_taxonomy_hide_taxonomy_ui": "0",
+                            "pick_post_status": "publish",
+                            "pick_post_author": "0",
+                            "repeatable": "0",
+                            "repeatable_format": "default",
+                            "default_evaluate_tags": "0",
+                            "default_empty_fields": "0",
+                            "roles_allowed": "administrator",
+                            "revisions_revision_field": "0",
+                            "enable_conditional_logic": "0",
+                            "conditional_logic_save_value": "0",
+                            "rest_pick_response": "array",
+                            "rest_pick_depth": "1",
+                            "required": "0"
+                        },
+                        {
+                            "name": "display_order",
+                            "id": 518,
+                            "label": "Display Order",
+                            "description": "Higher numbers appear first within each section. Leave blank and the vehicle sorts by name at the bottom.",
+                            "weight": 6,
+                            "type": "number",
+                            "number_format_type": "number",
+                            "number_format": "i18n",
+                            "number_decimals": "0",
+                            "number_format_soft": "0",
+                            "number_decimal_handling": "none",
+                            "number_step": "1",
+                            "number_max_length": "12",
+                            "number_html5": "0",
+                            "repeatable": "0",
+                            "repeatable_format": "default",
+                            "default_evaluate_tags": "0",
+                            "default_empty_fields": "0",
+                            "roles_allowed": "administrator",
+                            "revisions_revision_field": "0",
+                            "enable_conditional_logic": "0",
+                            "conditional_logic_save_value": "0",
+                            "rest_pick_response": "array",
+                            "rest_pick_depth": "1",
+                            "required": "0"
+                        },
+                        {
+                            "name": "vin",
+                            "id": 159,
+                            "label": "VIN",
+                            "description": "Optional",
+                            "weight": 7,
+                            "type": "text"
+                        },
+                        {
+                            "name": "color",
+                            "id": 160,
+                            "label": "Color",
+                            "description": "",
+                            "weight": 8,
+                            "type": "text"
+                        },
+                        {
+                            "name": "weight_lbs",
+                            "id": 161,
+                            "label": "Curb Weight",
+                            "description": "Number only, in pounds.",
+                            "weight": 9,
+                            "type": "text",
+                            "text_allowed_html_tags": "strong em a ul ol li b i",
+                            "text_max_length": "255",
+                            "repeatable": "0",
+                            "repeatable_format": "default",
+                            "default_evaluate_tags": "0",
+                            "default_empty_fields": "0",
+                            "roles_allowed": "administrator",
+                            "revisions_revision_field": "0",
+                            "enable_conditional_logic": "0",
+                            "conditional_logic_save_value": "0",
+                            "rest_pick_response": "array",
+                            "rest_pick_depth": "1",
+                            "required": "0"
+                        },
+                        {
+                            "name": "overview",
+                            "id": 349,
+                            "label": "Overview",
+                            "description": "Longer write-up.",
+                            "weight": 10,
+                            "type": "paragraph"
+                        }
+                    ]
+                },
+                {
+                    "name": "vehicle_drivetrain",
+                    "id": 9,
+                    "label": "Powertrain",
+                    "description": "",
+                    "weight": 1,
+                    "fields": [
+                        {
+                            "name": "engine_type",
+                            "id": 163,
+                            "label": "Engine Type",
+                            "description": "",
+                            "weight": 0,
+                            "type": "pick",
+                            "pick_object": "custom-simple",
+                            "pick_format_type": "single",
+                            "pick_format_single": "dropdown",
+                            "pick_custom": "v8|V8\nv6|V6\ni3|Inline-3\ni4|Inline-4\ni6|Inline-6\nv10|V10\nv12|V12\nrotary|Rotary\nelectric|Electric",
+                            "pick_format_multi": "list",
+                            "pick_display_format_multi": "default",
+                            "pick_display_format_separator": ", ",
+                            "pick_allow_add_new": "1",
+                            "pick_taggable": "0",
+                            "pick_show_icon": "1",
+                            "pick_show_edit_link": "1",
+                            "pick_show_view_link": "1",
+                            "pick_limit": "0",
+                            "pick_user_role": "Administrator",
+                            "pick_sync_taxonomy": "0",
+                            "pick_sync_taxonomy_hide_taxonomy_ui": "0",
+                            "pick_post_status": "publish",
+                            "pick_post_author": "0",
+                            "repeatable": "0",
+                            "repeatable_format": "default",
+                            "default_evaluate_tags": "0",
+                            "default_empty_fields": "0",
+                            "roles_allowed": "administrator",
+                            "revisions_revision_field": "0",
+                            "enable_conditional_logic": "0",
+                            "conditional_logic_save_value": "0",
+                            "rest_pick_response": "array",
+                            "rest_pick_depth": "1",
+                            "required": "0"
+                        },
+                        {
+                            "name": "engine_detail",
+                            "id": 164,
+                            "label": "Engine Detail",
+                            "description": "e.g. LS1 5.7L",
+                            "weight": 1,
+                            "type": "text"
+                        },
+                        {
+                            "name": "horsepower",
+                            "id": 347,
+                            "label": "Horsepower",
+                            "description": "Number only. Choose advertised or measured alongside.",
+                            "weight": 2,
+                            "type": "text",
+                            "text_allowed_html_tags": "strong em a ul ol li b i",
+                            "text_max_length": "255",
+                            "repeatable": "0",
+                            "repeatable_format": "default",
+                            "default_evaluate_tags": "0",
+                            "default_empty_fields": "0",
+                            "roles_allowed": "administrator",
+                            "revisions_revision_field": "0",
+                            "enable_conditional_logic": "0",
+                            "conditional_logic_save_value": "0",
+                            "rest_pick_response": "array",
+                            "rest_pick_depth": "1",
+                            "required": "0"
+                        },
+                        {
+                            "name": "hp_type",
+                            "id": 1673,
+                            "label": "Horsepower Type",
+                            "description": "",
+                            "weight": 3,
+                            "type": "pick",
+                            "pick_object": "custom-simple",
+                            "pick_custom": "bhp|Advertised (bhp)\nwhp|Measured (whp)",
+                            "pick_format_type": "single",
+                            "pick_format_single": "dropdown"
+                        },
+                        {
+                            "name": "torque",
+                            "id": 871,
+                            "label": "Torque",
+                            "description": "Number only, in lb-ft.",
+                            "weight": 4,
+                            "type": "text",
+                            "text_allowed_html_tags": "strong em a ul ol li b i",
+                            "text_max_length": "255",
+                            "repeatable": "0",
+                            "repeatable_format": "default",
+                            "default_evaluate_tags": "0",
+                            "default_empty_fields": "0",
+                            "roles_allowed": "administrator",
+                            "revisions_revision_field": "0",
+                            "enable_conditional_logic": "0",
+                            "conditional_logic_save_value": "0",
+                            "rest_pick_response": "array",
+                            "rest_pick_depth": "1",
+                            "required": "0"
+                        },
+                        {
+                            "name": "fuel_type",
+                            "id": 162,
+                            "label": "Fuel Type",
+                            "description": "",
+                            "weight": 5,
+                            "type": "pick",
+                            "pick_object": "custom-simple",
+                            "pick_format_type": "single",
+                            "pick_format_single": "dropdown",
+                            "pick_custom": "unleaded|Unleaded\npremium|Premium\ne85|E85\nflex_fuel|Flex-Fuel\ndiesel|Diesel\nrace_gas|Race Gas\nmethanol|Methanol\nhybrid|Hybrid\nelectric|Electric",
+                            "pick_format_multi": "list",
+                            "pick_display_format_multi": "default",
+                            "pick_display_format_separator": ", ",
+                            "pick_allow_add_new": "1",
+                            "pick_taggable": "0",
+                            "pick_show_icon": "1",
+                            "pick_show_edit_link": "1",
+                            "pick_show_view_link": "1",
+                            "pick_limit": "0",
+                            "pick_user_role": "Administrator",
+                            "pick_sync_taxonomy": "0",
+                            "pick_sync_taxonomy_hide_taxonomy_ui": "0",
+                            "pick_post_status": "publish",
+                            "pick_post_author": "0",
+                            "repeatable": "0",
+                            "repeatable_format": "default",
+                            "default_evaluate_tags": "0",
+                            "default_empty_fields": "0",
+                            "roles_allowed": "administrator",
+                            "revisions_revision_field": "0",
+                            "enable_conditional_logic": "0",
+                            "conditional_logic_save_value": "0",
+                            "rest_pick_response": "array",
+                            "rest_pick_depth": "1",
+                            "required": "0"
+                        },
+                        {
+                            "name": "drivetrain_type",
+                            "id": 165,
+                            "label": "Drivetrain Type",
+                            "description": "",
+                            "weight": 6,
+                            "type": "pick",
+                            "pick_object": "custom-simple",
+                            "pick_format_type": "single",
+                            "pick_format_single": "dropdown",
+                            "pick_custom": "rwd|Rear Wheel Drive (RWD)\nfwd|Front Wheel Drive (FWD)\nawd|All Wheel Drive (AWD)\n4wd|Four Wheel Drive (4WD)"
+                        },
+                        {
+                            "name": "transmission_type",
+                            "id": 166,
+                            "label": "Transmission Type",
+                            "description": "",
+                            "weight": 7,
+                            "type": "pick",
+                            "pick_object": "custom-simple",
+                            "pick_format_type": "single",
+                            "pick_format_single": "dropdown",
+                            "pick_custom": "automatic|Automatic\nmanual|Manual\ndct|Dual Clutch\ncvt|CVT"
+                        },
+                        {
+                            "name": "transmission_detail",
+                            "id": 167,
+                            "label": "Transmission Detail",
+                            "description": "e.g. 4L60E",
+                            "weight": 8,
+                            "type": "text"
+                        },
+                        {
+                            "name": "rear_gear",
+                            "id": 168,
+                            "label": "Final Drive Ratio",
+                            "description": "e.g. 3.42",
+                            "weight": 9,
+                            "type": "text",
+                            "text_allowed_html_tags": "strong em a ul ol li b i",
+                            "text_max_length": "255",
+                            "repeatable": "0",
+                            "repeatable_format": "default",
+                            "default_evaluate_tags": "0",
+                            "default_empty_fields": "0",
+                            "roles_allowed": "administrator",
+                            "revisions_revision_field": "0",
+                            "enable_conditional_logic": "0",
+                            "conditional_logic_save_value": "0",
+                            "rest_pick_response": "array",
+                            "rest_pick_depth": "1",
+                            "required": "0"
+                        }
+                    ]
+                },
+                {
+                    "name": "vehicle_notes",
+                    "id": 10,
+                    "label": "Partsbin, Wishlist & Photos",
+                    "description": "",
+                    "weight": 2,
+                    "fields": [
+                        {
+                            "name": "partsbin",
+                            "id": 169,
+                            "label": "Partsbin",
+                            "description": "Parts on hand, not yet installed. One per line.",
+                            "weight": 0,
+                            "type": "paragraph"
+                        },
+                        {
+                            "name": "wishlist",
+                            "id": 170,
+                            "label": "Wishlist",
+                            "description": "Parts and work still wanted. One per line.",
+                            "weight": 1,
+                            "type": "paragraph"
+                        },
+                        {
+                            "name": "external_links",
+                            "id": 171,
+                            "label": "Links",
+                            "description": "One per line, as Title | URL.",
+                            "weight": 2,
+                            "type": "paragraph"
+                        },
+                        {
+                            "name": "videos",
+                            "id": 1636,
+                            "label": "Videos",
+                            "description": "One per line, as Title | URL. Paste a YouTube link or the URL of a video uploaded to the Media Library.",
+                            "weight": 3,
+                            "type": "paragraph"
+                        },
+                        {
+                            "name": "gallery",
+                            "id": 501,
+                            "label": "Photos",
+                            "description": "Tag any images that belong to this vehicle. The same image can be added to several items.",
+                            "weight": 4,
+                            "type": "file",
+                            "file_format_type": "multi",
+                            "file_uploader": "attachment",
+                            "file_type": "images",
+                            "file_add_button": "Add Photos"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "templates": [
+        {
+            "name": "Club Single",
+            "uri": "",
+            "code": "<div class=\"dr-ref\">\r\n<h3>Club<\/h3>\r\n<table class=\"dr-spec\">\r\n<tr><th>Website<\/th><td>{@club_website}<\/td><\/tr>\r\n<\/table>\r\n<h3>Notes<\/h3>\r\n<div class=\"dr-notes\">{@club_notes}<\/div>\r\n\r\n<h3>Photos<\/h3>\r\n<div class=\"dr-photos\">[each gallery]<a class=\"dr-photo\" href=\"{@guid}\" target=\"_blank\" rel=\"noopener\"><img src=\"{@guid}\" loading=\"lazy\" alt=\"{@post_title}\"><\/a>[\/each]<\/div>\r\n\r\n<h3>Race Series<\/h3>\r\n<table>\r\n<thead><tr><th>Series<\/th><th>Full Name<\/th><\/tr><\/thead>\r\n<tbody>\r\n[garage_registry_list list=\"series_by_club\" id=\"{@ID}\"]\r\n<\/tbody>\r\n<\/table>\r\n<\/div>",
+            "id": 400,
+            "_edit_last": "1",
+            "admin_only": "0",
+            "restrict_capability": "0",
+            "show_restrict_message": "0",
+            "_pods_capability_allowed": [
+                ""
+            ],
+            "_edit_lock": "1787194066:1",
+            "_wp_old_date": [
+                "2026-08-16",
+                "2026-08-17"
+            ]
+        },
+        {
+            "name": "Dyno Run Row",
+            "uri": "",
+            "code": "<tr><td>{@dyno_date}<\/td><td>{@dyno_shop}<\/td><td>{@dyno_hp}<\/td><td>{@dyno_torque}<\/td><td>{@dyno_notes}<\/td><td class=\"dr-thumb\">[each dyno_file]<a class=\"dr-photo\" href=\"{@guid}\" target=\"_blank\" rel=\"noopener\"><img src=\"{@guid}\" loading=\"lazy\" alt=\"\"><\/a>[\/each]<\/td><\/tr>",
+            "id": 150,
+            "_edit_last": "1",
+            "admin_only": "0",
+            "restrict_capability": "0",
+            "show_restrict_message": "0",
+            "_pods_capability_allowed": [
+                ""
+            ],
+            "_edit_lock": "1787238339:1"
+        },
+        {
+            "name": "Event Type Single",
+            "uri": "",
+            "code": "<div class=\"dr-ref\">\r\n<h3>Notes<\/h3>\r\n<div class=\"dr-notes\">{@event_type_notes}<\/div>\r\n\r\n<h3>Photos<\/h3>\r\n<div class=\"dr-photos\">[each gallery]<a class=\"dr-photo\" href=\"{@guid}\" target=\"_blank\" rel=\"noopener\"><img src=\"{@guid}\" loading=\"lazy\" alt=\"{@post_title}\"><\/a>[\/each]<\/div>\r\n<\/div>",
+            "id": 402,
+            "_edit_last": "1",
+            "admin_only": "0",
+            "restrict_capability": "0",
+            "show_restrict_message": "0",
+            "_pods_capability_allowed": [
+                ""
+            ],
+            "_edit_lock": "1787194066:1",
+            "_wp_old_date": [
+                "2026-08-16",
+                "2026-08-17"
+            ]
+        },
+        {
+            "name": "Modification Row",
+            "uri": "",
+            "code": "<div class=\"dr-mod\" data-cat=\"{@mod_cat}\"><span class=\"dr-mfr\" data-href=\"{@mfg.mfg_url}\">{@mfg.name}<\/span><span class=\"dr-part\" data-href=\"{@mod_part_link}\">{@mod_part}<\/span><\/div>",
+            "id": 144,
+            "_edit_last": "1",
+            "admin_only": "0",
+            "restrict_capability": "0",
+            "show_restrict_message": "0",
+            "_pods_capability_allowed": [
+                ""
+            ],
+            "_edit_lock": "1787194067:1",
+            "_wp_old_date": "2026-08-17"
+        },
+        {
+            "name": "Race Series Row",
+            "uri": "",
+            "code": "<tr><td><a href=\"{@permalink}\">{@post_title}<\/a><\/td><td>{@series_full_name}<\/td><\/tr>",
+            "id": 396,
+            "_edit_last": "1",
+            "admin_only": "0",
+            "restrict_capability": "0",
+            "show_restrict_message": "0",
+            "_pods_capability_allowed": [
+                ""
+            ],
+            "_edit_lock": "1787194065:1"
+        },
+        {
+            "name": "Race Series Single",
+            "uri": "",
+            "code": "<div class=\"dr-ref\">\r\n<h3>Series<\/h3>\r\n<table class=\"dr-spec\">\r\n<tr><th>Full Name<\/th><td>{@series_full_name}<\/td><\/tr>\r\n<tr><th>Club<\/th><td>{@series_club}<\/td><\/tr>\r\n<tr><th>Website<\/th><td>{@series_website}<\/td><\/tr>\r\n<\/table>\r\n<h3>Notes<\/h3>\r\n<div class=\"dr-notes\">{@series_notes}<\/div>\r\n\r\n<h3>Photos<\/h3>\r\n<div class=\"dr-photos\">[each gallery]<a class=\"dr-photo\" href=\"{@guid}\" target=\"_blank\" rel=\"noopener\"><img src=\"{@guid}\" loading=\"lazy\" alt=\"{@post_title}\"><\/a>[\/each]<\/div>\r\n\r\n<h3>Season Standings<\/h3>\r\n<table>\r\n<thead><tr><th>Season<\/th><th>Vehicle<\/th><th>Class<\/th><th>Points<\/th><th>Place<\/th><\/tr><\/thead>\r\n<tbody>\r\n[garage_registry_list list=\"standings_series\" id=\"{@ID}\"]\r\n<\/tbody>\r\n<\/table>\r\n<\/div>",
+            "id": 404,
+            "_edit_last": "1",
+            "admin_only": "0",
+            "restrict_capability": "0",
+            "show_restrict_message": "0",
+            "_pods_capability_allowed": [
+                ""
+            ],
+            "_edit_lock": "1787194066:1",
+            "_wp_old_date": [
+                "2026-08-16",
+                "2026-08-17"
+            ]
+        },
+        {
+            "name": "Season Standing Row",
+            "uri": "",
+            "code": "<tr><td>{@standing_series}<\/td><td>{@standing_class}<\/td><td>{@standing_season}<\/td><td>{@standing_points}<\/td><td>{@standing_place}<\/td><\/tr>",
+            "id": 146,
+            "_edit_last": "1",
+            "admin_only": "0",
+            "restrict_capability": "0",
+            "show_restrict_message": "0",
+            "_pods_capability_allowed": [
+                ""
+            ],
+            "_edit_lock": "1787194068:1"
+        },
+        {
+            "name": "Season Standing Row (Series)",
+            "uri": "",
+            "code": "<tr><td>{@standing_season}<\/td><td>{@standing_vehicle}<\/td><td>{@standing_class}<\/td><td>{@standing_points}<\/td><td>{@standing_place}<\/td><\/tr>",
+            "id": 398,
+            "_edit_last": "1",
+            "admin_only": "0",
+            "restrict_capability": "0",
+            "show_restrict_message": "0",
+            "_pods_capability_allowed": [
+                ""
+            ],
+            "_edit_lock": "1787194065:1"
+        },
+        {
+            "name": "Timeslip Best Eighth",
+            "uri": "",
+            "code": "<tr><th class=\"dr-bestlbl\">Best 1\/8 Mile<\/th><td class=\"dr-dateonly\">{@result_date}<\/td><td>{@result_track}<\/td><td>{@result_sixty}<\/td><td class=\"dr-val dr-bestval\" data-dist=\"1\/8\">{@result_eighth_et}<\/td><td class=\"dr-val\" data-dist=\"1\/8\">{@result_eighth_mph}<\/td><td><a class=\"dr-detail\" href=\"{@permalink}\">Details<\/a><\/td><\/tr>",
+            "id": 1642,
+            "_edit_lock": "1787230465:1",
+            "_edit_last": "1",
+            "admin_only": "0",
+            "restrict_capability": "0",
+            "show_restrict_message": "0",
+            "_pods_capability_allowed": [
+                ""
+            ]
+        },
+        {
+            "name": "Timeslip Best Quarter",
+            "uri": "",
+            "code": "<tr><th class=\"dr-bestlbl\">Best 1\/4 Mile<\/th><td class=\"dr-dateonly\">{@result_date}<\/td><td>{@result_track}<\/td><td>{@result_sixty}<\/td><td class=\"dr-val dr-bestval\" data-dist=\"1\/4\">{@result_et}<\/td><td class=\"dr-val\" data-dist=\"1\/4\">{@result_mph}<\/td><td><a class=\"dr-detail\" href=\"{@permalink}\">Details<\/a><\/td><\/tr>",
+            "id": 1643,
+            "_edit_lock": "1787230466:1",
+            "_edit_last": "1",
+            "admin_only": "0",
+            "restrict_capability": "0",
+            "show_restrict_message": "0",
+            "_pods_capability_allowed": [
+                ""
+            ]
+        },
+        {
+            "name": "Timeslip Best Sixty",
+            "uri": "",
+            "code": "<tr><th class=\"dr-bestlbl\">Best 60 ft<\/th><td class=\"dr-dateonly\">{@result_date}<\/td><td>{@result_track}<\/td><td class=\"dr-bestval\">{@result_sixty}<\/td><td class=\"dr-pick\" data-q=\"{@result_et}\" data-e=\"{@result_eighth_et}\"><\/td><td class=\"dr-pick\" data-q=\"{@result_mph}\" data-e=\"{@result_eighth_mph}\"><\/td><td><a class=\"dr-detail\" href=\"{@permalink}\">Details<\/a><\/td><\/tr>",
+            "id": 1641,
+            "_edit_lock": "1787230464:1",
+            "_edit_last": "1",
+            "admin_only": "0",
+            "restrict_capability": "0",
+            "show_restrict_message": "0",
+            "_pods_capability_allowed": [
+                ""
+            ]
+        },
+        {
+            "name": "Timeslip Row",
+            "uri": "",
+            "code": "<tr><td>{@result_date}<\/td><td>{@result_track}<\/td><td>{@result_sixty}<\/td><td>{@result_eighth_et}<\/td><td>{@result_eighth_mph}<\/td><td>{@result_et}<\/td><td>{@result_mph}<\/td><td><a class=\"dr-detail\" href=\"{@permalink}\">Details<\/a><\/td><\/tr>",
+            "id": 148,
+            "_edit_last": "1",
+            "admin_only": "0",
+            "restrict_capability": "0",
+            "show_restrict_message": "0",
+            "_pods_capability_allowed": [
+                ""
+            ],
+            "_edit_lock": "1787194067:1",
+            "_wp_old_date": "2026-08-16"
+        },
+        {
+            "name": "Timeslip Row (All)",
+            "uri": "",
+            "code": "<tr data-veh=\"{@result_vehicle.post_name}\"><td>{@result_date}<\/td><td class=\"dr-vehcell\" data-nick=\"{@result_vehicle.nickname}\">{@result_vehicle}<\/td><td>{@result_track}<\/td><td>{@result_sixty}<\/td><td>{@result_eighth_et}<\/td><td>{@result_eighth_mph}<\/td><td>{@result_et}<\/td><td>{@result_mph}<\/td><td><a class=\"dr-detail\" href=\"{@permalink}\">Details<\/a><\/td><\/tr>",
+            "id": 1648
+        },
+        {
+            "name": "Timeslip Row (Track 1\/8)",
+            "uri": "",
+            "code": "<tr><td>{@result_date}<\/td><td>{@result_vehicle}<\/td><td>{@result_da}<\/td><td>{@result_rt}<\/td><td>{@result_eighth_et}<\/td><td>{@result_eighth_mph}<\/td><td><a class=\"dr-detail\" href=\"{@permalink}\">Details<\/a><\/td><\/tr>",
+            "id": 524,
+            "_edit_last": "1",
+            "admin_only": "0",
+            "restrict_capability": "0",
+            "show_restrict_message": "0",
+            "_pods_capability_allowed": [
+                ""
+            ],
+            "_edit_lock": "1787238347:1",
+            "_wp_old_date": "2026-08-17"
+        },
+        {
+            "name": "Timeslip Row (Track Other)",
+            "uri": "",
+            "code": "<tr><td>{@result_date}<\/td><td>{@result_vehicle}<\/td><td>{@result_event}<\/td><td>{@result_class}<\/td><td>{@result_notes}<\/td><td><a class=\"dr-detail\" href=\"{@permalink}\">Details<\/a><\/td><\/tr>",
+            "id": 526,
+            "_edit_last": "1",
+            "admin_only": "0",
+            "restrict_capability": "0",
+            "show_restrict_message": "0",
+            "_pods_capability_allowed": [
+                ""
+            ],
+            "_edit_lock": "1787238347:1",
+            "_wp_old_date": "2026-08-17"
+        },
+        {
+            "name": "Timeslip Row (Track)",
+            "uri": "",
+            "code": "<tr><td>{@result_date}<\/td><td>{@result_vehicle}<\/td><td>{@result_da}<\/td><td>{@result_rt}<\/td><td>{@result_et}<\/td><td>{@result_mph}<\/td><td><a class=\"dr-detail\" href=\"{@permalink}\">Details &rsaquo;<\/a><\/td><\/tr>",
+            "id": 388,
+            "_edit_last": "1",
+            "admin_only": "0",
+            "restrict_capability": "0",
+            "show_restrict_message": "0",
+            "_pods_capability_allowed": [
+                ""
+            ],
+            "_edit_lock": "1787238338:1"
+        },
+        {
+            "name": "Timeslip Single",
+            "uri": "",
+            "code": "<div class=\"dr-slip\">\r\n\r\n<h3>Run<\/h3>\r\n<table class=\"dr-head\">\r\n<tr><th>Vehicle<\/th><td>{@result_vehicle}<\/td><\/tr>\r\n<tr><th>Date<\/th><td>{@result_date}<\/td><\/tr>\r\n<tr><th>Track<\/th><td>{@result_track}<\/td><\/tr>\r\n<tr><th>Temp<\/th><td class=\"dr-unit\" data-unit=\"F\">{@result_temp}<\/td><\/tr>\r\n<tr><th>Lane<\/th><td>{@result_lane}<\/td><\/tr>\r\n<tr><th>Density Altitude<\/th><td class=\"dr-unit\" data-unit=\"ft\">{@result_da}<\/td><\/tr>\r\n<tr><th>Dial In<\/th><td>{@result_dialin}<\/td><\/tr>\r\n<\/table>\r\n\r\n<h3>Increments<\/h3>\r\n<table class=\"dr-inc\">\r\n<thead><tr><th>RT<\/th><th>60 ft<\/th><th>330 ft<\/th><th>1\/8 ET<\/th><th>1\/8 MPH<\/th><th>1000 ft<\/th><th>1\/4 ET<\/th><th>1\/4 MPH<\/th><\/tr><\/thead>\r\n<tbody><tr>\r\n<td>{@result_rt}<\/td><td>{@result_sixty}<\/td><td>{@result_330}<\/td><td>{@result_eighth_et}<\/td>\r\n<td>{@result_eighth_mph}<\/td><td>{@result_thousand}<\/td><td>{@result_et}<\/td><td>{@result_mph}<\/td>\r\n<\/tr><\/tbody>\r\n<\/table>\r\n\r\n<h3>Result<\/h3>\r\n<div class=\"dr-outcome\">{@result_win}<\/div>\r\n\r\n<h3>Image<\/h3>\r\n<div class=\"dr-photos\">[each result_image]<a class=\"dr-photo\" href=\"{@guid}\" target=\"_blank\" rel=\"noopener\"><img src=\"{@guid}\" loading=\"lazy\" alt=\"{@post_title}\"><\/a>[\/each]<\/div>\r\n<h3>Notes<\/h3>\r\n<div class=\"dr-notes\">{@result_notes}<\/div>\r\n\r\n<h3>Event<\/h3>\r\n<table class=\"dr-head\">\r\n<tr><th>Event Type<\/th><td>{@result_event_type}<\/td><\/tr>\r\n<tr><th>Race Series<\/th><td>{@result_series}<\/td><\/tr>\r\n<tr><th>Club<\/th><td>{@result_club}<\/td><\/tr>\r\n<tr><th>Event<\/th><td>{@result_event}<\/td><\/tr>\r\n<tr><th>Class<\/th><td>{@result_class}<\/td><\/tr>\r\n<\/table>\r\n\r\n<\/div>",
+            "id": 302,
+            "_edit_last": "1",
+            "admin_only": "0",
+            "restrict_capability": "0",
+            "show_restrict_message": "0",
+            "_pods_capability_allowed": [
+                ""
+            ],
+            "_edit_lock": "1787238437:1",
+            "_wp_old_date": [
+                "2026-08-16",
+                "2026-08-17"
+            ]
+        },
+        {
+            "name": "Track Single",
+            "uri": "",
+            "code": "<div class=\"dr-track\">\r\n\r\n<h3>Track Information<\/h3>\r\n<table class=\"dr-spec\">\r\n<tr><th>Location<\/th><td>{@track_location}<\/td><\/tr>\r\n<tr><th>Coordinates<\/th><td>[if track_coords]<a href=\"https:\/\/www.google.com\/maps\/search\/?api=1&query={@track_coords}\" target=\"_blank\" rel=\"noopener\">{@track_coords}<\/a>[\/if]<\/td><\/tr>\r\n<tr><th>Elevation<\/th><td>[if track_elevation]{@track_elevation} ft[\/if]<\/td><\/tr>\r\n<tr><th>Track Length<\/th><td>{@track_length} {@track_length_other}<\/td><\/tr>\r\n<tr><th>Radio<\/th><td>[if track_radio]{@track_radio}[\/if]<\/td><\/tr>\r\n<tr><th>Status<\/th><td>{@track_status}<\/td><\/tr>\r\n<tr><th>Website<\/th><td>{@track_website}<\/td><\/tr>\r\n<tr><th>Facebook<\/th><td>{@track_facebook}<\/td><\/tr>\r\n<\/table>\r\n\r\n<h3>Notes<\/h3>\r\n<div class=\"dr-notes\">{@track_notes}<\/div>\r\n\r\n\r\n<h3>Photos<\/h3>\r\n<div class=\"dr-photos\">[each gallery]<a class=\"dr-photo\" href=\"{@guid}\" target=\"_blank\" rel=\"noopener\"><img src=\"{@guid}\" loading=\"lazy\" alt=\"{@post_title}\"><\/a>[\/each]<\/div>\r\n\r\n<h3>Timeslips at this Track<\/h3>\r\n[if track_length=\"eighth\"]\r\n<table>\r\n<thead><tr><th>Date<\/th><th>Vehicle<\/th><th>DA (ft)<\/th><th>RT<\/th><th>1\/8 ET<\/th><th>1\/8 MPH<\/th><th><\/th><\/tr><\/thead>\r\n<tbody>[garage_registry_list list=\"track_timeslips\" id=\"{@ID}\" template=\"Timeslip Row (Track 1\/8)\"]<\/tbody>\r\n<\/table>\r\n[\/if]\r\n[if track_length=\"quarter\"]\r\n<table>\r\n<thead><tr><th>Date<\/th><th>Vehicle<\/th><th>DA (ft)<\/th><th>RT<\/th><th>1\/4 ET<\/th><th>1\/4 MPH<\/th><th><\/th><\/tr><\/thead>\r\n<tbody>[garage_registry_list list=\"track_timeslips\" id=\"{@ID}\" template=\"Timeslip Row (Track)\"]<\/tbody>\r\n<\/table>\r\n[\/if]\r\n[if track_length=\"other\"]\r\n<table>\r\n<thead><tr><th>Date<\/th><th>Vehicle<\/th><th>Event<\/th><th>Class<\/th><th>Notes<\/th><th><\/th><\/tr><\/thead>\r\n<tbody>[garage_registry_list list=\"track_timeslips\" id=\"{@ID}\" template=\"Timeslip Row (Track Other)\"]<\/tbody>\r\n<\/table>\r\n[\/if]\r\n\r\n<\/div>",
+            "id": 390,
+            "_edit_last": "1",
+            "admin_only": "0",
+            "restrict_capability": "0",
+            "show_restrict_message": "0",
+            "_pods_capability_allowed": [
+                ""
+            ],
+            "_edit_lock": "1787238437:1",
+            "_wp_old_date": [
+                "2026-08-16",
+                "2026-08-17"
+            ]
+        },
+        {
+            "name": "Vehicle Card",
+            "uri": "",
+            "code": "<a class=\"dr-card\" href=\"{@permalink}\">\r\n<span class=\"dr-card-photo\" style=\"background-image:url('{@post_thumbnail_url.medium_large}')\"><\/span>\r\n<span class=\"dr-card-body\">\r\n<span class=\"dr-card-name\" data-nick=\"{@nickname}\">{@post_title}<\/span>\r\n<span class=\"dr-card-ymm\">{@year} {@make} {@model}<\/span>\r\n<span class=\"dr-card-spec\">{@engine_type} &middot; {@drivetrain_type} &middot; {@transmission_type}<\/span>\r\n<span class=\"dr-card-status\">{@ownership_status}<\/span>\r\n<\/span>\r\n<\/a>",
+            "id": 239,
+            "_edit_last": "1",
+            "admin_only": "0",
+            "restrict_capability": "0",
+            "show_restrict_message": "0",
+            "_pods_capability_allowed": [
+                ""
+            ],
+            "_edit_lock": "1787194067:1"
+        },
+        {
+            "name": "Vehicle Single",
+            "uri": "",
+            "code": "<div class=\"dr-vehicle alignwide\">\r\n<h3>General Information<\/h3>\r\n<table class=\"dr-specs\">\r\n<tr><th>Year, Make &amp; Model<\/th><td>{@year} {@make} {@model}<\/td><\/tr>\r\n<tr><th>Tagline<\/th><td>{@tagline}<\/td><\/tr>\r\n<tr><th>Ownership Status<\/th><td>{@ownership_status}<\/td><\/tr>\r\n<tr><th>Color<\/th><td>{@color}<\/td><\/tr>\r\n<tr><th>Curb Weight<\/th><td class=\"dr-unit\" data-unit=\"lbs\">{@weight_lbs}<\/td><\/tr>\r\n<tr><th>Fuel Type<\/th><td>{@fuel_type}<\/td><\/tr>\r\n<tr><th>Engine Type<\/th><td>{@engine_type} {@engine_detail}<\/td><\/tr>\r\n<tr><th>Drivetrain Type<\/th><td>{@drivetrain_type}<\/td><\/tr>\r\n<tr><th>Transmission Type<\/th><td>{@transmission_type} {@transmission_detail}<\/td><\/tr>\r\n<tr><th>Horsepower<\/th><td class=\"dr-unit\" data-unit=\"{@hp_type}\">{@horsepower}<\/td><\/tr><tr><th>Torque<\/th><td class=\"dr-unit\" data-unit=\"lb-ft\">{@torque}<\/td><\/tr>\r\n<tr><th>Final Drive Ratio<\/th><td>{@rear_gear}<\/td><\/tr>\r\n<\/table>\r\n<h3>Modifications<\/h3>\r\n<div class=\"dr-mods\">\r\n[garage_registry_list list=\"modifications\" id=\"{@ID}\"]\r\n<\/div>\r\n<h3>Season Standings<\/h3>\r\n<table>\r\n<thead><tr><th>Series<\/th><th>Class<\/th><th>Season<\/th><th>Points<\/th><th>Overall Place<\/th><\/tr><\/thead>\r\n<tbody>\r\n[garage_registry_list list=\"standings_vehicle\" id=\"{@ID}\"]\r\n<\/tbody>\r\n<\/table>\r\n<h3>Timeslips <a class=\"dr-viewall\" href=\"\/timeslips\/?car={@post_name}\">View all<\/a><\/h3>\r\n<table class=\"dr-best\">\r\n<thead><tr><th>Best<\/th><th>Date<\/th><th>Track<\/th><th>60 ft<\/th><th>ET<\/th><th>MPH<\/th><th><\/th><\/tr><\/thead>\r\n<tbody>\r\n[garage_registry_list list=\"best_sixty\" id=\"{@ID}\"]\r\n[garage_registry_list list=\"best_eighth\" id=\"{@ID}\"]\r\n[garage_registry_list list=\"best_quarter\" id=\"{@ID}\"]\r\n<\/tbody>\r\n<\/table>\r\n<h3>Dyno Runs<\/h3>\r\n<table>\r\n<thead><tr><th>Date<\/th><th>Shop<\/th><th>HP<\/th><th>Torque<\/th><th>Notes<\/th><th>Sheet<\/th><\/tr><\/thead>\r\n<tbody>\r\n[garage_registry_list list=\"dyno_runs\" id=\"{@ID}\"]\r\n<\/tbody>\r\n<\/table>\r\n<h3>Overview<\/h3>\r\n<div class=\"dr-notes\">{@overview}<\/div>\r\n\r\n<h3>Partsbin<\/h3>\r\n<div class=\"dr-notes dr-bullets\">{@partsbin}<\/div>\r\n<h3>Wishlist<\/h3>\r\n<div class=\"dr-notes dr-bullets\">{@wishlist}<\/div>\r\n<h3>Links<\/h3>\r\n<div class=\"dr-notes dr-links\">{@external_links}<\/div>\r\n<h3>Videos<\/h3>\r\n<div class=\"dr-videos\">{@videos}<\/div>\r\n<h3>Photos<\/h3>\r\n<div class=\"dr-photos\">[each gallery]<a class=\"dr-photo\" href=\"{@guid}\" target=\"_blank\" rel=\"noopener\"><img src=\"{@guid}\" loading=\"lazy\" alt=\"{@post_title}\"><\/a>[\/each]<\/div>\r\n<\/div>",
+            "id": 142,
+            "_edit_last": "1",
+            "admin_only": "0",
+            "restrict_capability": "0",
+            "show_restrict_message": "0",
+            "_pods_capability_allowed": [
+                ""
+            ],
+            "_edit_lock": "1787239204:1",
+            "_wp_old_date": [
+                "2026-08-02",
+                "2026-08-16",
+                "2026-08-17"
+            ],
+            "pod_reference": {
+                "pod": ""
+            }
+        }
+    ]
+}
